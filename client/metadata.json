@@ -1,0 +1,6 @@
+{
+  "name": "FinSight — AI Personal Finance Advisor",
+  "description": "Intelligent personal finance management platform for tracking income and expenses, planning budgets, monitoring savings goals, and receiving AI-powered financial insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
