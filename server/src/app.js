@@ -7,6 +7,7 @@ const {env}=require("./config/env");
 const {globalLimiter}=require("./middleware/rateLimiters");
 const {notFoundRoute,errorHandler}=require("./middleware/errorHandler");
 const app=express();
+app.set("trust proxy", 1);
 if(env.trustProxy) app.set("trust proxy",env.trustProxy);
 app.disable("x-powered-by");
 app.use(helmet());

@@ -8,3 +8,8 @@ firestore-debug.log
 *.log
 coverage/
 .DS_Store
+
+# Firebase Service Account Credentials
+FIREBASE_SERVICE_ACCOUNT_JSON
+firebase-service-account.json
+*service-account*.json
