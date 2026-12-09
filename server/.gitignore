@@ -13,3 +13,18 @@ coverage/
 FIREBASE_SERVICE_ACCOUNT_JSON
 firebase-service-account.json
 *service-account*.json
+
+
+# Firebase Service Account Credentials
+server/FIREBASE_SERVICE_ACCOUNT_JSON.json
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
