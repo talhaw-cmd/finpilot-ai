@@ -1,30 +1,24 @@
-node_modules/
-.env
-.env.*
-!.env.example
-service-account*.json
-firebase-debug.log
-firestore-debug.log
-*.log
-coverage/
-.DS_Store
-
-# Firebase Service Account Credentials
-FIREBASE_SERVICE_ACCOUNT_JSON
-firebase-service-account.json
-*service-account*.json
-
-
-# Firebase Service Account Credentials
-server/FIREBASE_SERVICE_ACCOUNT_JSON.json
-
-# Environment Variables
-.env
-.env.*
-!.env.example
 
 # Dependencies
 node_modules/
 
-# Logs
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Firebase service account credentials
+FIREBASE_SERVICE_ACCOUNT_JSON
+FIREBASE_SERVICE_ACCOUNT_JSON.json
+firebase-service-account.json
+service-account*.json
+*service-account*.json
+
+# Firebase logs
+firebase-debug.log
+firestore-debug.log
 *.log
+
+# Coverage and OS files
+coverage/
+.DS_Store
